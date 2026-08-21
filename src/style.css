@@ -24,6 +24,10 @@ body {
 }
 
 nav {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	background-color: var(--color-bg);
 	display: flex;
 	justify-content: center;
 	gap: 0.5rem;
@@ -89,8 +93,11 @@ nav button.active {
 }
 
 .dish {
-	padding-bottom: 1.5rem;
-	border-bottom: 1px solid var(--color-sand);
+	background-color: #fff;
+	border: none;
+	border-radius: 12px;
+	padding: 1.25rem 1.5rem;
+	box-shadow: 0 2px 8px rgba(43, 43, 38, 0.06);
 }
 
 .dish h3 {
@@ -139,11 +146,11 @@ nav button.active {
 }
 
 .photo-credit {
-    margin-top: 2rem;
-    font-size: 0.8rem;
-    color: #9a9a90;
+	margin-top: 2rem;
+	font-size: 0.8rem;
+	color: #9a9a90;
 }
 
 .photo-credit a {
-    color: #9a9a90;
+	color: #9a9a90;
 }
