@@ -1,0 +1,163 @@
+/*!*********************************************************************************************************************************************************!*\
+  !*** external "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght400;500;600&display=swap" ***!
+  \*********************************************************************************************************************************************************/
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght400;500;600&display=swap");
+/*!***************************!*\
+  !*** css ./src/style.css ***!
+  \***************************/
+
+:root {
+	--color-bg: #faf7f2;
+	--color-text: #2b2b26;
+	--color-primary: #4a5d3a;
+	--color-accent: #b5482f;
+	--color-sand: #e8e2d5;
+
+	--font-display: "Fraunces", serif;
+	--font-body: "Inter", sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-body);
+	background-color: var(--color-bg);
+	color: var(--color-text);
+	line-height: 1.6;
+}
+
+nav {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	background-color: var(--color-bg);
+	display: flex;
+	justify-content: center;
+	gap: 0.5rem;
+	padding: 1.5rem 1rem;
+}
+
+nav button {
+	font-family: var(--font-body);
+	font-style: 1rem;
+	font-weight: 500;
+	padding: 0.6rem 1.5rem;
+	border: none;
+	border-radius: 999px;
+	background-color: transparent;
+	color: var(--color-text);
+	cursor: pointer;
+	transition:
+		background-color 0.2s ease,
+		color 0.2s ease;
+}
+
+nav button:hover {
+	background-color: var(--color-sand);
+}
+
+nav button.active {
+	background-color: var(--color-primary);
+	color: #fff;
+}
+
+#content {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 1rem 1.5rem 4rem;
+}
+
+.homepage img {
+	width: 100%;
+	border-radius: 12px;
+	display: block;
+	margin-bottom: 1.5rem;
+	max-height: 420px;
+	object-fit: cover;
+}
+
+.homepage h1 {
+	font-family: var(--font-display);
+	font-size: 2.5rem;
+	font-weight: 600;
+	margin: 0 0 0.75rem;
+	color: var(--color-primary);
+}
+
+.homepage p {
+	font-size: 1.05rem;
+	color: var(--color-text);
+}
+
+.menu {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.dish {
+	background-color: #fff;
+	border: none;
+	border-radius: 12px;
+	padding: 1.25rem 1.5rem;
+	box-shadow: 0 2px 8px rgba(43, 43, 38, 0.06);
+}
+
+.dish h3 {
+	font-family: var(--font-display);
+	font-size: 1.3rem;
+	font-weight: 600;
+	margin: 0 0 0.3rem;
+	color: var(--color-primary);
+}
+
+.dish p {
+	margin: 0 0 0.4rem;
+	color: #5c5c54;
+	font-size: 0.95rem;
+}
+
+.dish span {
+	font-weight: 600;
+	color: var(--color-accent);
+}
+
+.contact h1 {
+	font-family: var(--font-display);
+	font-size: 2rem;
+	font-weight: 600;
+	color: var(--color-primary);
+	margin-bottom: 1rem;
+}
+
+.contact-info {
+	font-style: normal;
+	background-color: var(--color-sand);
+	padding: 1.5rem;
+	border-radius: 12px;
+}
+
+.contact-info p {
+	margin: 0 0 0.4rem;
+}
+
+.contact-info p:first-child {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 1.1rem;
+	color: var(--color-primary);
+}
+
+.photo-credit {
+	margin-top: 2rem;
+	font-size: 0.8rem;
+	color: #9a9a90;
+}
+
+.photo-credit a {
+	color: #9a9a90;
+}
+
