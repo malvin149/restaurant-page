@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght400;500;600&display=swap");
+
+:root {
+	--color-bg: #faf7f2;
+	--color-text: #2b2b26;
+	--color-primary: #4a5d3a;
+	--color-accent: #b5482f;
+	--color-sand: #e8e2d5;
+
+	--font-display: "Fraunces", serif;
+	--font-body: "Inter", sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
