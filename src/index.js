@@ -10,6 +10,7 @@ const tabs = [
 ]
 
 const nav = document.createElement("nav")
+const buttons = []
 
 tabs.forEach(({ label, render }) => {
 	const button = document.createElement("button")
@@ -17,9 +18,13 @@ tabs.forEach(({ label, render }) => {
 	button.addEventListener("click", () => {
 		document.getElementById("content").replaceChildren()
 		render()
+		buttons.forEach((btn) => btn.classList.remove("active"))
+		button.classList.add("active")
 	})
+	buttons.push(button)
 	nav.appendChild(button)
 })
 
 document.body.prepend(nav)
+buttons[0].classList.add("active")
 renderHomepage()
