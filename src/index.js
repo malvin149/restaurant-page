@@ -1,3 +1,4 @@
 import "./style.css"
+import { renderHomepage } from "./homepage"
 
-document.getElementById("content").textContent = "Trattoria Bella – coming soon"
+renderHomepage()
