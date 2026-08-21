@@ -16,9 +16,40 @@
 }
 
 body {
-    margin: 0;
-    font-family: var(--font-body);
-    background-color: var(--color-bg);
-    color: var(--color-text);
-    line-height: 1.6;
+	margin: 0;
+	font-family: var(--font-body);
+	background-color: var(--color-bg);
+	color: var(--color-text);
+	line-height: 1.6;
+}
+
+nav {
+	display: flex;
+	justify-content: center;
+	gap: 0.5rem;
+	padding: 1.5rem 1rem;
+}
+
+nav button {
+	font-family: var(--font-body);
+	font-style: 1rem;
+	font-weight: 500;
+	padding: 0.6rem 1.5rem;
+	border: none;
+	border-radius: 999px;
+	background-color: transparent;
+	color: var(--color-text);
+	cursor: pointer;
+	transition:
+		background-color 0.2s ease,
+		color 0.2s ease;
+}
+
+nav button:hover {
+	background-color: var(--color-sand);
+}
+
+nav button.active {
+	background-color: var(--color-primary);
+	color: #fff;
 }
