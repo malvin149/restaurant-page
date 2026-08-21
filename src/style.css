@@ -81,3 +81,33 @@ nav button.active {
 	font-size: 1.05rem;
 	color: var(--color-text);
 }
+
+.menu {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.dish {
+	padding-bottom: 1.5rem;
+	border-bottom: 1px solid var(--color-sand);
+}
+
+.dish h3 {
+	font-family: var(--font-display);
+	font-size: 1.3rem;
+	font-weight: 600;
+	margin: 0 0 0.3rem;
+	color: var(--color-primary);
+}
+
+.dish p {
+	margin: 0 0 0.4rem;
+	color: #5c5c54;
+	font-size: 0.95rem;
+}
+
+.dish span {
+	font-weight: 600;
+	color: var(--color-accent);
+}
